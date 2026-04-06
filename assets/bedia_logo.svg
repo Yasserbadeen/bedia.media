@@ -1,0 +1,29 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="120" fill="url(#bg)"/>
+  <rect x="58" y="76" width="396" height="360" rx="54" fill="url(#panel)" stroke="rgba(255,255,255,0.18)"/>
+  <path d="M118 168C118 148.118 134.118 132 154 132H358C377.882 132 394 148.118 394 168V184H118V168Z" fill="url(#top)"/>
+  <circle cx="154" cy="158" r="11" fill="#F8C15C"/>
+  <circle cx="186" cy="158" r="11" fill="#67E8F9"/>
+  <circle cx="218" cy="158" r="11" fill="#EEF6FF"/>
+  <rect x="144" y="224" width="224" height="24" rx="12" fill="#EEF6FF" fill-opacity="0.92"/>
+  <rect x="144" y="268" width="184" height="18" rx="9" fill="#9DDCFF" fill-opacity="0.95"/>
+  <rect x="144" y="304" width="150" height="18" rx="9" fill="#9DB2C7" fill-opacity="0.72"/>
+  <rect x="144" y="350" width="96" height="30" rx="15" fill="#17B6FF"/>
+  <path d="M322 328L366 362V294L322 328Z" fill="#67E8F9"/>
+  <path d="M102 410C143.132 452.785 196.933 476 256.5 476C316.067 476 369.868 452.785 411 410" stroke="#67E8F9" stroke-width="12" stroke-linecap="round" opacity="0.85"/>
+  <defs>
+    <linearGradient id="bg" x1="46" y1="32" x2="452" y2="474" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#081221"/>
+      <stop offset="0.55" stop-color="#0A1B32"/>
+      <stop offset="1" stop-color="#0D335B"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="88" y1="96" x2="426" y2="434" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102640"/>
+      <stop offset="1" stop-color="#0A1730"/>
+    </linearGradient>
+    <linearGradient id="top" x1="118" y1="132" x2="394" y2="184" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17B6FF"/>
+      <stop offset="1" stop-color="#0A7DFF"/>
+    </linearGradient>
+  </defs>
+</svg>
